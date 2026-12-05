@@ -1,0 +1,28 @@
+name: Bug Report
+description: Report a reproducible bug in OpenAds Analytics
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Please use synthetic data only. Never attach real client ad reports or secrets.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run `openads analyze sample.csv`
+        2. Observe ...
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment (OS, Python version, Node version)
+      placeholder: "Windows 11, Python 3.12, Node 22"
